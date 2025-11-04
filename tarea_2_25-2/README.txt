@@ -65,6 +65,6 @@ Durante la ejecución se muestran:
 - La distancia usada es Manhattan.
 - El programa controla que todos los hilos terminen correctamente.
 
-11. Resumen final
+11. Resumen
 Este programa muestra cómo usar concurrencia con pthreads, variables de condición y sincronización por ticks. 
 Permite observar el comportamiento de varios hilos que interactúan sobre un mismo entorno compartido.
